@@ -49,7 +49,7 @@ def main():
 
         st.write("Predicted classes")
         for sentence, prediction in zip(sentences, predictions):
-            st.write(f"Input: {sentence} | Predicted class: {prediction}")
+            st.write(f"Input: {sentence}    |   Predicted class: {prediction}")
     else:
         st.write("Please Enter Sentences")
 
