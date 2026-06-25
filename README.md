@@ -2,6 +2,8 @@
 
 A Simple Spam Classification Engine that classifies a given SMS a spam or ham (not spam).
 
+[Live Demo](https://arumparithi-spam-classification-app.streamlit.app)
+
 ---
 
 ## 🚀 Project Overview
